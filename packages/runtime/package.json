@@ -109,7 +109,7 @@
     "hono": "^4.11.4",
     "openai": "^4.85.1 || >=5.0.0",
     "partial-json": "^0.1.7",
-    "phoenix": "^1.8.4",
+    "phoenix": "^1.8.9",
     "pino": "^9.2.0",
     "pino-pretty": "^11.2.1",
     "reflect-metadata": "^0.2.2",
